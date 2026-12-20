@@ -1,0 +1,25 @@
+{
+  "title": "OpenWrt",
+  "config": {
+    "step": {
+      "user": {
+        "title": "OpenWrt gailu berria",
+        "data": {
+          "id": "Gailuaren izena (bakarra)",
+          "address": "Ostalari-izena edo IP helbidea",
+          "username": "Ubus-erako sarbidea duen erabiltzaile-izena",
+          "password": "Pasahitza",
+          "https": "Erabili HTTPS",
+          "verify_cert": "Egiaztatu HTTPS ziurtagiria",
+          "port": "Ataka pertsonalizatua ('0' lehenetsia erabiltzeko)",
+          "path": "Ubus amaiera-puntuaren URI bidea",
+          "interval": "Datuak eskuratzeko tartea, segundotan",
+          "wps": "WPS euskarria",
+          "wan_devices": "WAN gailuen izenak (komaz bereizita)",
+          "wifi_devices": "Wi-Fi gailuen izenak (komaz bereizita)",
+          "mesh_devices": "Mesh gailuen izenak (komaz bereizita)"
+        }
+      }
+    }
+  }
+}
