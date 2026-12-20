@@ -1,0 +1,25 @@
+{
+  "title": "OpenWrt",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nuevo dispositivo OpenWrt",
+        "data": {
+          "id": "Nombre del dispositivo (único)",
+          "address": "Nombre de host o dirección IP",
+          "username": "Nombre de usuario con acceso a Ubus",
+          "password": "Contraseña",
+          "https": "Usar HTTPS",
+          "verify_cert": "Verificar el certificado HTTPS",
+          "port": "Puerto personalizado ('0' para usar el predeterminado)",
+          "path": "Ruta URI del punto de conexión de Ubus",
+          "interval": "Intervalo de obtención de datos en segundos",
+          "wps": "Compatibilidad con WPS",
+          "wan_devices": "Nombres de dispositivos WAN (separados por comas)",
+          "wifi_devices": "Nombres de dispositivos Wi-Fi (separados por comas)",
+          "mesh_devices": "Nombres de dispositivos de malla (separados por comas)"
+        }
+      }
+    }
+  }
+}
